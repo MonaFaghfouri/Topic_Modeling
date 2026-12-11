@@ -10,6 +10,10 @@
 
 ---
 
+## Article reproducibility package
+
+[How Detection Choices Shape Digital Risk Visibility](risk_visibility_audit/README.md) provides the analysis scripts, aggregate results, independent validation, and documentation for the article.
+
 ## 🚀 Project Overview
 
 This project presents an **end-to-end Natural Language Processing (NLP) framework for analyzing Persian social media discourse** using multiple topic-modeling and semantic-analysis techniques.
