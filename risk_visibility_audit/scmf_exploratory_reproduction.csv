@@ -1,0 +1,13 @@
+domain,feature,counts_match,original_p,recomputed_p,original_q,recomputed_q
+Economic,Expression,True,0.4058215773890732,0.4058215773890732,1.0,1.0
+Economic,Ambiguity,True,1.0,1.0,1.0,1.0
+Economic,Context,True,0.1469877582419658,0.14698775824196586,0.8819265494517952,0.8819265494517952
+Economic,Metaphor,True,1.0,1.0,1.0,1.0
+Economic,Multiword,True,0.8565709492826263,0.8565709492826263,1.0,1.0
+Economic,Variation,True,0.0828514275322786,0.08285142753227862,0.8819265494517952,0.8819265494517952
+Environmental,Expression,True,1.0,1.0,1.0,1.0
+Environmental,Ambiguity,True,0.3592233009708738,0.3592233009708738,1.0,1.0
+Environmental,Context,True,1.0,1.0,1.0,1.0
+Environmental,Metaphor,True,1.0,1.0,1.0,1.0
+Environmental,Multiword,True,0.7915589246585273,0.7915589246585273,1.0,1.0
+Environmental,Variation,True,1.0,1.0,1.0,1.0

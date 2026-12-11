@@ -1,0 +1,4 @@
+reference,n,agreement,kappa
+Original independent raters,500,0.958,0.9308969574917569
+Semantic independent raters,500,0.852,0.7713325134264896
+Original versus semantic adjudicated,500,0.854,0.7707401638108639

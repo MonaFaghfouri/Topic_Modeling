@@ -1,0 +1,11 @@
+domain,fold,test_n,cross_fold_near_duplicate_test_posts
+Economic,1,100,0
+Economic,2,100,0
+Economic,3,100,0
+Economic,4,98,0
+Economic,5,100,0
+Environmental,1,100,0
+Environmental,2,101,0
+Environmental,3,99,0
+Environmental,4,99,0
+Environmental,5,99,0
